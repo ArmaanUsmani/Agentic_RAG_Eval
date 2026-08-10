@@ -70,10 +70,12 @@ agentic-rag-eval/
 └── requirements.txt         # Frozen Python dependencies
 
 
-# Quickstart & Setup - 
+# Quickstart & Setup
 
-1. Clone Repository & Setup Virtual Environment 
-git clone [https://github.com/armaanusmani/agentic-rag-eval.git]
+1. Clone Repository & Setup Virtual Environment
+
+```bash
+git clone [https://github.com/armaanusmani/agentic-rag-eval.git](https://github.com/armaanusmani/agentic-rag-eval.git)
 cd agentic-rag-eval
 
 python3 -m venv venv
