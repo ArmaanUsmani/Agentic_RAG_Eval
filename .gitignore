@@ -1,0 +1,17 @@
+# Environment & Secrets
+.env
+*.env
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Local Vector Store & Data Caches
+chroma_db/
+__pycache__/
+*.pyc
+.DS_Store
+
+# PyTorch / HuggingFace Model Caches
+.cache/
