@@ -73,7 +73,7 @@ agentic-rag-eval/
 # Quickstart & Setup - 
 
 1. Clone Repository & Setup Virtual Environment 
-git clone [https://github.com/YOUR_USERNAME/agentic-rag-eval.git](https://github.com/YOUR_USERNAME/agentic-rag-eval.git)
+git clone [https://github.com/ArmaanUsmani/agentic-rag-eval.git](https://github.com/YOUR_USERNAME/agentic-rag-eval.git)
 cd agentic-rag-eval
 
 python3 -m venv venv
