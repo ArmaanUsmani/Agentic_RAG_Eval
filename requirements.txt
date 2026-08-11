@@ -6,3 +6,4 @@ groq
 openai
 langchain
 langchain-community
+langchain-experimental
