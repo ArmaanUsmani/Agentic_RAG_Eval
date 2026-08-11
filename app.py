@@ -2,6 +2,7 @@ import streamlit as st
 import os
 import time
 import subprocess
+import sys
 
 # Import your main RAG function. 
 # Ensure this matches the exact function name in your src/agent.py
@@ -34,7 +35,7 @@ with st.sidebar:
                 
                 # 2. Run your existing pipeline scripts sequentially
                 try:
-                    subprocess.run(["python3", "src/vector_store.py"], check=True)
+                    subprocess.run([sys.executable, "src/vector_store.py"], check=True)
                     st.session_state.pdf_indexed = True
                     st.success("✅ Document parsed, chunked, and indexed successfully!")
                 except subprocess.CalledProcessError:
