@@ -1,4 +1,5 @@
 # Agentic RAG Evaluation & Benchmarking Framework - 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)](https://agentic-rag-armaan.streamlit.app/)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)
 ![License MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![ChromaDB](https://img.shields.io/badge/VectorDB-ChromaDB-orange.svg)
